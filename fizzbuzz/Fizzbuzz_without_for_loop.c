@@ -17,14 +17,14 @@ void fizzbuzz(int n){
       i++;
       //decrements the number
       n--;
-      //recurses, i dont think further explanation needed
+      //recursion, i dont think further explanation needed
       fizzbuzz(n); i % 15 == 0 ? printf("FizzBuzz\n") : i % 3 == 0 ? printf("Fizz\n") : i % 5 == 0 ? printf("Buzz\n"): printf("%d\n", i);
     }
 }
 //Uses pure ternerary operators.
 void Fizzbuzz(int n){
     n <= 0 ? exit(0) : i % 15 == 0 ? printf("FizzBuzz\n") : i % 3 == 0 ? printf("Fizz\n") : i % 5 == 0 ? printf("Buzz\n"): printf("%d\n", i);
-    i++;
+    i++;0
     Fizzbuzz(n - 1);
 }
 
