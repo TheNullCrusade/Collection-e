@@ -1,9 +1,12 @@
 #include <cmath>
 #include <iostream>
 #include <string>
+#include <algorithm> //for_reverse on arch ig
 using namespace std;
 
 // Problem #1
+
+// note to self: ↓this wouldn't work when it returns int leave it as is
 long long sumOfAllTheIntegersDivisibleBy4or7from1to500(){
     long long ans{0};
     for(int i{1}; i <= 500; i++){
@@ -68,7 +71,7 @@ int numOfPalindromes1thru9999(){
     int counter{0};
     for(int i{1}; i <= 9999; i++){
         string plc = to_string(i);
-        reverse(plc.begin(), plc.end());
+        std::reverse(plc.begin(), plc.end());
         int plch1 = stoi(plc);
         if(plch1 == i){
             counter++;
@@ -85,7 +88,21 @@ int numOfPalindromes1thru9999(){
 
 //problem #7
 
-
+//problem #10
+int summationOfNumSeq(){
+    int sequence[100], val;
+    sequence[0] = 7;
+    for(int i = 1; i <=100; i++){
+        sequence[i] = 0;
+    }
+    for(int j{0}; j < 100; j++){
+        sequence[j + 1] = (sequence[j] * sequence[j] + 3) % 101;
+    }
+    for(int c{0}; c < 100; c++){
+        val += sequence[c];
+    }
+    return val;
+}
 
 
 
@@ -95,7 +112,8 @@ int main(){
     //int val = countOf7used1through1000();
     //int val = sumOfDigits1thru1000();
     //int val = shiIdkWhatToNameThis();
-    int val = numOfPalindromes1thru9999();
+    //int val = numOfPalindromes1thru9999();
+    int val  = summationOfNumSeq();
     printf("%d\n", val);
-}
 
+}
