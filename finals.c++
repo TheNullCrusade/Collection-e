@@ -3,111 +3,165 @@
 #include <string>
 #include <algorithm> //for_reverse on arch ig
 #include <stdexcept>
+#include <cstdint>
 using namespace std;
 
-// Problem #1
 
-// note to self: ↓this wouldn't work when it returns int leave it as is
-long long sumOfAllTheIntegersDivisibleBy4or7from1to500(){
-    long long ans{0};
-    for(int i{1}; i <= 500; i++){
-        i % 28 == 0 ? ans += i : i % 4 == 0 ? ans += i : i % 7 == 0 ? ans += i : ans += 0;
+namespace sum {
+    // Problem #1
+
+    // note to self: ↓this wouldn't work when it's int leave it as is
+    static long long sumOfAllTheIntegersDivisibleBy4or7from1to500(){
+        long long ans{0};
+        for(int i{1}; i <= 500; i++){
+            i % 28 == 0 ? ans += i : i % 4 == 0 ? ans += i : i % 7 == 0 ? ans += i : ans += 0;
+        }
+        return ans;
     }
-    return ans; 
+
+    //problem #3
+    static int sumOfDigits1thru1000(){
+
+        int sum_val{0};
+
+        for(int i{0}; i <= 1000; i++){
+            sum_val += i % 10;
+            sum_val += (i/10) % 10;
+            sum_val += (i/100) % 10;
+            sum_val += (i/1000) % 10;
+        }
+        return sum_val;
+    }
+    //problem #4
+    static int shiIdkWhatToNameThis(){
+        int sum_val{0};
+        int num_seq[1000];
+        num_seq[0] = 1;
+        num_seq[1] = 2;
+        for(int i = 2; i < 1000; i++){
+            num_seq[i] = 0;
+        }
+        for(int j{2}; j < 1000; j++){
+            num_seq[j] = num_seq[j - 1] + num_seq[j - 2];
+        }
+        for(int k{0}; num_seq[k] < 1000 ; k++ ){
+            if(num_seq[k] % 2 == 0){
+                sum_val += num_seq[k];
+            }
+        }
+
+        return sum_val;
+    }
+    //problem #10
+    static int summationOfNumSeq(){
+        int sequence[100], val{0};
+        sequence[0] = 7;
+        for(int i = 1; i <=100; i++){
+            sequence[i] = 0;
+        }
+        for(int j{0}; j < 100; j++){
+            sequence[j + 1] = (sequence[j] * sequence[j] + 3) % 101;
+        }
+        for(int c{0}; c < 100; c++){
+            val += sequence[c];
+        }
+        return val;
+    }
 }
 
-// Problem #2
-int countOf7used1through1000(){
-    int count{1};
-    for(int i{16}; i < 998; i++){
-        if( i % 10 == 7){
-            count++;
+namespace count {
+    // Problem #2
+    static int countOf7used1through1000(){
+        int count{1};
+        for(int i{16}; i < 998; i++){
+            if( i % 10 == 7){
+                count++;
+            }
+            if( (i/10) % 10 == 7){
+                count++;
+            }
+            if ( (i/100) == 7 ){
+                count++;
+            }
         }
-        if( (i/10) % 10 == 7){
-            count++;
-        }
-        if ( (i/100) == 7 ){ 
-            count++;
-        }
-    }
-    return count;
-}
-//problem #3
-int sumOfDigits1thru1000(){
-
-    int sum_val{0};
-
-    for(int i{0}; i <= 1000; i++){
-        sum_val += i % 10;
-        sum_val += (i/10) % 10;
-        sum_val += (i/100) % 10;
-        sum_val += (i/1000) % 10;
-    }
-    return sum_val;
-}
-
-//problem #4
-int shiIdkWhatToNameThis(){
-    int sum_val{0};
-    int num_seq[1000];
-    num_seq[0] = 1;
-    num_seq[1] = 2;
-    for(int i = 2; i < 1000; i++){
-        num_seq[i] = 0;
-    }
-    for(int j{2}; j < 1000; j++){
-        num_seq[j] = num_seq[j - 1] + num_seq[j - 2];
-    }
-    for(int k{0}; num_seq[k] < 1000 ; k++ ){
-        if(num_seq[k] % 2 == 0){
-            sum_val += num_seq[k];
-        }
+        return count;
     }
 
-    return sum_val;
-}
+    //problem #5
+    static int countOfPalindromes1thru9999(){
+        int counter{0};
+        for(int i{1}; i <= 9999; i++){
+            string plc = to_string(i);
+            ranges::reverse(plc);
+            int plch1 = stoi(plc);
+            if(plch1 == i){
+                counter++;
+            }
 
-//problem #5
-int numOfPalindromes1thru9999(){
-    int counter{0};
-    for(int i{1}; i <= 9999; i++){
-        string plc = to_string(i);
-        std::reverse(plc.begin(), plc.end());
-        int plch1 = stoi(plc);
-        if(plch1 == i){
-            counter++;
         }
-        
+        return counter;
     }
-    return counter;
+
+    //problem #7
+    static int countOfQuadraticTripletPairs(int upper_bound){
+        int counter{0};
+        for(int c{1}; c <= upper_bound ; c++){
+            for(int b{1}; b < c ; b++ ){
+                for(int a{1}; a <  b; a++ ){
+                    if(((b * b) + (a * a)) == (c * c)) {
+                        counter++;
+                    }
+                }
+            }
+        }
+
+        return counter;
+    }
 }
 
-//problem #6
-/*bruh TO-DO LATER THIS ONE FRFR*/
-class prime{
-    
-    
-    public:
-        bool checkIfPrime(int number_being_checked){
+namespace prime{
+    //problem #6
+        static bool checkIfPrime(int64_t number_being_checked){
             if(number_being_checked <= 0){
                 throw runtime_error("Number being checked must be a natural number");
             }
             switch(number_being_checked){
                 case 1:
                     return false;
-                    break;
+
                 case 2: 
                     return true;
-                    break;
+
                 default:
                     break;
             }
             if(number_being_checked % 2 == 0){
                 return false;
             }
-            int divisorsToCheck = static_cast<int>(ceil(sqrt(number_being_checked)));
+            auto divisorsToCheck = static_cast<int64_t>(sqrt(number_being_checked) + 1);
+            for(int64_t i{3}; i <= divisorsToCheck; i += 2) {
+                if(number_being_checked % i == 0) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        static uint32_t sumOfPrimes(int lower_bound, int upper_bound) {
+            uint32_t sum_val{0};
+            if (lower_bound == 0 && upper_bound == 0 ) {
+                lower_bound = 100;
+                upper_bound = 200;
+            }
+            for (; lower_bound <= upper_bound; lower_bound++) {
+                if (checkIfPrime(lower_bound)) {
+                    sum_val += lower_bound;
+                }
+            }
+
+            return sum_val;
         }
 }
+
 
 //problem #7
 
@@ -116,7 +170,7 @@ class prime{
 //problem #8
 
 //problem #9
-int somethingConjectureHighestStepsIdk(){
+static int somethingConjectureHighestStepsIdk(){
     int ret_val{0};
     long long plcholder{0};
     for(int i{1}; i <= 999; i++){
@@ -140,56 +194,46 @@ int somethingConjectureHighestStepsIdk(){
 
     return ret_val;
 }
-//problem #10
-int summationOfNumSeq(){
-    int sequence[100], val;
-    sequence[0] = 7;
-    for(int i = 1; i <=100; i++){
-        sequence[i] = 0;
-    }
-    for(int j{0}; j < 100; j++){
-        sequence[j + 1] = (sequence[j] * sequence[j] + 3) % 101;
-    }
-    for(int c{0}; c < 100; c++){
-        val += sequence[c];
-    }
-    return val;
-}
+
 
 //problem #11
 
-int quadraticTripletPairs(int upper_bound){
-    //upper_bount = 100;   /* <--Uncomment this to set upper bound to 100 */
-    int counter{0};
-        for(int c{1}; c <= upper_bound ; c++){
-            for(int b{1}; b < c ; b++ ){
-                for(int a{1}; a <  b; a++ ){
-                    if(((b * b) + (a * a)) == (c * c)) {
-                    counter++;
-                    }
-                }
-            }
-        }
 
-    return counter;
-}
 
 //problem #12
 
 
-int main(){
-    //int val = sumOfAllTheIntegersDivisibleBy4or7from1to500();
-    
-    //int val = countOf7used1through1000();
-    //int val = sumOfDigits1thru1000();
-    //int val = shiIdkWhatToNameThis();
-    //int val = numOfPalindromes1thru9999();
-    // int val  = summationOfNumSeq();
 
-    //int val = somethingConjunctionHighestStepsIdk();
-    int val = quadraticTripletPairs(100);
+int main(){
+
+
+    cout << sum::sumOfAllTheIntegersDivisibleBy4or7from1to500() << "\n";
     
-    
-    printf("%d\n", val);
+    cout << count::countOf7used1through1000() << "\n";
+    cout << sum::sumOfDigits1thru1000() << "\n";
+    cout << sum::shiIdkWhatToNameThis() << "\n";
+    cout << count::countOfPalindromes1thru9999() << "\n";
+    cout << sum::summationOfNumSeq() << "\n";
+
+    cout << somethingConjectureHighestStepsIdk() << "\n";
+    cout << count::countOfQuadraticTripletPairs(100) << "\n";
+    cout << prime::sumOfPrimes(100, 200) << "\n";
+
+    printf("enter a number to check if it's prime");
+    while (1) {
+        int input{0}, val{0};
+
+        cin >> input;
+
+        try {
+            val = prime::checkIfPrime(input);
+        } catch (runtime_error& e) {
+            cout << "Error: " << e.what() << "\n";
+
+        }
+        val == 1 ? printf("Prime\n") : printf("Not a prime\n");
+     }
+
+
 
 }
