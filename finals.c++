@@ -90,9 +90,10 @@ int numOfPalindromes1thru9999(){
 
 
 
+//problem #8
+
 //problem #9
-/* I think i should utilize my GPU for this problem yeah ts is taking too long*/
-int somethingConjunctionHighestStepsIdk(){
+int somethingConjectureHighestStepsIdk(){
     int ret_val{0};
     long long plcholder{0};
     for(int i{1}; i <= 999; i++){
@@ -132,6 +133,25 @@ int summationOfNumSeq(){
     return val;
 }
 
+//problem #11
+
+int quadraticTripletPairs(){
+
+    int counter{0};
+        for(int c{1}; c <= 100 ; c++){
+            for(int b{1}; b < c ; b++ ){
+                for(int a{1}; a <  b; a++ ){
+                    if(((b * b) + (a * a)) == (c * c)) {
+                    counter++;
+                    }
+                }
+            }
+        }
+
+    return counter;
+}
+
+//problem #12
 
 
 int main(){
@@ -143,7 +163,10 @@ int main(){
     //int val = numOfPalindromes1thru9999();
     // int val  = summationOfNumSeq();
 
-    int val = somethingConjunctionHighestStepsIdk();
+    //int val = somethingConjunctionHighestStepsIdk();
+    int val = quadraticTripletPairs();
+    
+    
     printf("%d\n", val);
 
 }
