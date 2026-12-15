@@ -88,6 +88,34 @@ int numOfPalindromes1thru9999(){
 
 //problem #7
 
+
+
+//problem #9
+/* I think i should utilize my GPU for this problem yeah ts is taking too long*/
+int somethingConjunctionHighestStepsIdk(){
+    int ret_val{0};
+    long long plcholder{0};
+    for(int i{1}; i <= 999; i++){
+        long long step_count{0};
+        long long prz{i};
+        while(prz != 1) {
+            if(prz % 2 == 0){
+                prz = prz / 2;
+                step_count++;
+            } else {
+                prz = 3 * prz + 1;
+                step_count++;
+            }
+        } 
+        if (plcholder < step_count) {
+            plcholder = step_count;
+            ret_val = i;
+        }
+        else continue;
+    }
+
+    return ret_val;
+}
 //problem #10
 int summationOfNumSeq(){
     int sequence[100], val;
@@ -113,7 +141,9 @@ int main(){
     //int val = sumOfDigits1thru1000();
     //int val = shiIdkWhatToNameThis();
     //int val = numOfPalindromes1thru9999();
-    int val  = summationOfNumSeq();
+    // int val  = summationOfNumSeq();
+
+    int val = somethingConjunctionHighestStepsIdk();
     printf("%d\n", val);
 
 }
