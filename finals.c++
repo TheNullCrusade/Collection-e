@@ -135,10 +135,10 @@ int summationOfNumSeq(){
 
 //problem #11
 
-int quadraticTripletPairs(){
-
+int quadraticTripletPairs(int upper_bound){
+    //upper_bount = 100;
     int counter{0};
-        for(int c{1}; c <= 100 ; c++){
+        for(int c{1}; c <= upper_bound ; c++){
             for(int b{1}; b < c ; b++ ){
                 for(int a{1}; a <  b; a++ ){
                     if(((b * b) + (a * a)) == (c * c)) {
@@ -164,7 +164,7 @@ int main(){
     // int val  = summationOfNumSeq();
 
     //int val = somethingConjunctionHighestStepsIdk();
-    int val = quadraticTripletPairs();
+    int val = quadraticTripletPairs(1000);
     
     
     printf("%d\n", val);
