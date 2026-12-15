@@ -2,6 +2,7 @@
 #include <iostream>
 #include <string>
 #include <algorithm> //for_reverse on arch ig
+#include <stdexcept>
 using namespace std;
 
 // Problem #1
@@ -83,8 +84,30 @@ int numOfPalindromes1thru9999(){
 
 //problem #6
 /*bruh TO-DO LATER THIS ONE FRFR*/
-
-
+class prime{
+    
+    
+    public:
+        bool checkIfPrime(int number_being_checked){
+            if(number_being_checked <= 0){
+                throw runtime_error("Number being checked must be a natural number");
+            }
+            switch(number_being_checked){
+                case 1:
+                    return false;
+                    break;
+                case 2: 
+                    return true;
+                    break;
+                default:
+                    break;
+            }
+            if(number_being_checked % 2 == 0){
+                return false;
+            }
+            int divisorsToCheck = static_cast<int>(ceil(sqrt(number_being_checked)));
+        }
+}
 
 //problem #7
 
@@ -136,7 +159,7 @@ int summationOfNumSeq(){
 //problem #11
 
 int quadraticTripletPairs(int upper_bound){
-    //upper_bount = 100;
+    //upper_bount = 100;   /* <--Uncomment this to set upper bound to 100 */
     int counter{0};
         for(int c{1}; c <= upper_bound ; c++){
             for(int b{1}; b < c ; b++ ){
@@ -164,7 +187,7 @@ int main(){
     // int val  = summationOfNumSeq();
 
     //int val = somethingConjunctionHighestStepsIdk();
-    int val = quadraticTripletPairs(1000);
+    int val = quadraticTripletPairs(100);
     
     
     printf("%d\n", val);
