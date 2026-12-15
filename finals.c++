@@ -162,11 +162,6 @@ namespace prime{
         }
 }
 
-
-//problem #7
-
-
-
 //problem #8
 
 //problem #9
