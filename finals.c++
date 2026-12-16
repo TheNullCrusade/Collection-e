@@ -4,6 +4,7 @@
 #include <algorithm> //for_reverse on arch ig
 #include <stdexcept>
 #include <cstdint>
+#include <vector>
 using namespace std;
 
 
@@ -11,7 +12,7 @@ namespace sum {
     // Problem #1
 
     // note to self: ↓this wouldn't work when it's int leave it as is
-    static long long sumOfAllTheIntegersDivisibleBy4or7from1to500(){
+    long long sumOfAllTheIntegersDivisibleBy4or7from1to500(){
         long long ans{0};
         for(int i{1}; i <= 500; i++){
             i % 28 == 0 ? ans += i : i % 4 == 0 ? ans += i : i % 7 == 0 ? ans += i : ans += 0;
@@ -20,7 +21,7 @@ namespace sum {
     }
 
     //problem #3
-    static int sumOfDigits1thru1000(){
+    int sumOfDigits1thru1000(){
 
         int sum_val{0};
 
@@ -33,7 +34,7 @@ namespace sum {
         return sum_val;
     }
     //problem #4
-    static int shiIdkWhatToNameThis(){
+    int shiIdkWhatToNameThis(){
         int sum_val{0};
         int num_seq[1000];
         num_seq[0] = 1;
@@ -55,11 +56,33 @@ namespace sum {
 
     //problem #8
 
-    static int sumOfPerfectNumbers(){
+    int sumOfPerfectNumbers(){
+        int sum{0};
 
+        for (int i{1}; i <= 10000; i++) {
+            vector<int> divisors;
+            for (int j{1}; j < i; j++) {
+                if (i % j == 0) {
+                    divisors.push_back(j);
+                }
+            }
+            int test_sum{0};
+            for (int divisor : divisors) {
+                test_sum += divisor;
+            }
+
+            if (test_sum == i) {
+                //case: is perfect
+
+                sum += i;
+            }
+
+        }
+
+        return sum;
     }
     //problem #10
-    static int summationOfNumSeq(){
+    int summationOfNumSeq(){
         int sequence[100], val{0};
         sequence[0] = 7;
         for(int i = 1; i  < 100; i++){
@@ -77,7 +100,7 @@ namespace sum {
 
 namespace count {
     // Problem #2
-    static int countOf7used1through1000(){
+    int countOf7used1through1000(){
         int count{1};
         for(int i{16}; i < 998; i++){
             if( i % 10 == 7){
@@ -94,7 +117,7 @@ namespace count {
     }
 
     //problem #5
-    static int countOfPalindromes1thru9999(){
+    int countOfPalindromes1thru9999(){
         int counter{0};
         for(int i{1}; i <= 9999; i++){
             string plc = to_string(i);
@@ -111,7 +134,7 @@ namespace count {
     }
 
     //problem #7
-    static int countOfQuadraticTripletPairs(int upper_bound){
+    int countOfQuadraticTripletPairs(int upper_bound){
         int counter{0};
         for(int c{1}; c <= upper_bound ; c++){
             for(int b{1}; b < c ; b++ ){
@@ -127,14 +150,14 @@ namespace count {
     }
 
     //problem #12
-    static int countOf1sInBinaryNums(){
+    int countOf1sInBinaryNums(){
         int count{0};
 
         for(int i{1}; i <= 1000; i++){
-        int  remainder{0}, dividend{i};
+        int dividend{i};
 
         while(dividend > 0){
-            remainder = dividend % 2;
+            int remainder = dividend % 2;
             dividend /= 2;
             if(remainder == 1){
                 count++;
@@ -153,7 +176,7 @@ namespace count {
 
 namespace prime{
     //problem #6
-        static bool checkIfPrime(int64_t number_being_checked){
+        bool checkIfPrime(int64_t number_being_checked){
             if(number_being_checked <= 0){
                 throw runtime_error("Number being checked must be a natural number");
             }
@@ -178,7 +201,7 @@ namespace prime{
             }
             return true;
         }
-        static uint32_t sumOfPrimes(int lower_bound, int upper_bound) {
+        uint32_t sumOfPrimes(int lower_bound, int upper_bound) {
             uint32_t sum_val{0};
             if (lower_bound == 0 && upper_bound == 0 ) {
                 lower_bound = 100;
@@ -195,7 +218,7 @@ namespace prime{
 }
 
 //problem #9
-static int somethingConjectureHighestStepsIdk(){
+int somethingConjectureHighestStepsIdk(){
     int ret_val{0};
     long long plcholder{0};
     for(int i{1}; i <= 999; i++){
@@ -235,7 +258,9 @@ int main(){
     cout << count::countOfQuadraticTripletPairs(100) << "\n";
     cout << prime::sumOfPrimes(100, 200) << "\n";
     cout << count::countOf1sInBinaryNums() << "\n";
-     */
+
     cout << count::countOf1sInBinaryNums() << "\n";
+     */
+    cout << sum::sumOfPerfectNumbers();
     return 0;
 }

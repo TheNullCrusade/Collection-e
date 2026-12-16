@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirWorkflowSchedules">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a7a7212d-3515-4e5c-915e-bcf584445443" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;TheNullCrusade&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/TheNullCrusade/Collection-e.git&quot;,
+    &quot;accountId&quot;: &quot;3ac8a2df-1d2f-405d-b3ae-1e8b43ff1c1e&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="mock://diff.cpp" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000308747213" />
+      <entry key="MS500" value="1.0778447188838114" />
+      <entry key="S2" value="2.661503851824761" />
+      <entry key="S5" value="4.867784789803084" />
+      <entry key="S10" value="7.341611104697667" />
+      <entry key="S30" value="17.220549934811952" />
+      <entry key="S60" value="27.128195076163312" />
+      <entry key="M2" value="35.8499062092753" />
+      <entry key="M5" value="43.073554817104124" />
+      <entry key="M10" value="46.10552203406599" />
+      <entry key="M15" value="49.08202709831042" />
+      <entry key="M30" value="74.35821687020079" />
+      <entry key="H1" value="145.17114868932856" />
+      <entry key="H2" value="236.87319842839693" />
+      <entry key="H4" value="312.58723844612285" />
+      <entry key="D1" value="399.3709723439611" />
+      <entry key="W1" value="416.97801005347134" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.8855651973504357E-306" />
+      <entry key="S10" value="1.3731588390825123E-153" />
+      <entry key="S30" value="1.111493529933838E-51" />
+      <entry key="S60" value="3.334492113753514E-26" />
+      <entry key="M2" value="1.8501121697956594E-13" />
+      <entry key="M5" value="9.579178499031656E-6" />
+      <entry key="M10" value="0.004569155887981275" />
+      <entry key="M15" value="0.040429403585338426" />
+      <entry key="M30" value="0.408533297795542" />
+      <entry key="H1" value="1.3909178621543894" />
+      <entry key="H2" value="2.618572786352152" />
+      <entry key="H4" value="3.611928317086554" />
+      <entry key="D1" value="4.735030758127788" />
+      <entry key="W1" value="4.961227746054962" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.6523336498829986E-4" />
+      <entry key="MS500" value="0.27133009838736344" />
+      <entry key="S2" value="2.1660216353791726" />
+      <entry key="S5" value="4.522339979876519" />
+      <entry key="S10" value="7.0849565982471265" />
+      <entry key="S30" value="17.06637142720199" />
+      <entry key="S60" value="27.020380502364315" />
+      <entry key="M2" value="35.78207647489366" />
+      <entry key="M5" value="43.04169466485771" />
+      <entry key="M10" value="46.093095721555535" />
+      <entry key="M15" value="49.11009648619719" />
+      <entry key="M30" value="74.75499986141764" />
+      <entry key="H1" value="146.54749019953712" />
+      <entry key="H2" value="239.47849120699996" />
+      <entry key="H4" value="316.18996992496886" />
+      <entry key="D1" value="404.10397138743116" />
+      <entry key="W1" value="421.93893293665633" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NVhDZS2JTv7fP2rgW4WyT3keIt" />
+  <component name="ProjectStatusUIService">{
+  &quot;uiKindId&quot;: &quot;Widget&quot;
+}</component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "C/C++ File.finals.c++.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "1",
+    "last_opened_file_path": "/home/kieth/Projecten",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "cidr.DebugProfilesConfigurable"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="finals.c++" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="Collection-e" TARGET_NAME="finals.c++" CONFIG_NAME="finals.c++">
+      <option name="sourceFile" value="finals.c++" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="C/C++ File.finals.c++" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.finals.c++&quot;
+      },
+      &quot;second&quot;: &quot;a2f8f012-f4e8-43bc-a7b4-be44edde06ab&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 6
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a7a7212d-3515-4e5c-915e-bcf584445443" name="Changes" comment="" />
+      <created>1797338022962</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797338022962</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
