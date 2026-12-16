@@ -243,24 +243,3 @@ int somethingConjectureHighestStepsIdk(){
     return ret_val;
 }
 
-int main(){
-
-    /*
-    cout << sum::sumOfAllTheIntegersDivisibleBy4or7from1to500() << "\n";
-
-    cout << count::countOf7used1through1000() << "\n";
-    cout << sum::sumOfDigits1thru1000() << "\n";
-    cout << sum::shiIdkWhatToNameThis() << "\n";
-    cout << count::countOfPalindromes1thru9999() << "\n";
-    cout << sum::summationOfNumSeq() << "\n";
-
-    cout << somethingConjectureHighestStepsIdk() << "\n";
-    cout << count::countOfQuadraticTripletPairs(100) << "\n";
-    cout << prime::sumOfPrimes(100, 200) << "\n";
-    cout << count::countOf1sInBinaryNums() << "\n";
-
-    cout << count::countOf1sInBinaryNums() << "\n";
-     */
-    cout << sum::sumOfPerfectNumbers();
-    return 0;
-}
