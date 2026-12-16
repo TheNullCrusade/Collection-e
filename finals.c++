@@ -52,11 +52,17 @@ namespace sum {
 
         return sum_val;
     }
+
+    //problem #8
+
+    static int sumOfPerfectNumbers(){
+
+    }
     //problem #10
     static int summationOfNumSeq(){
         int sequence[100], val{0};
         sequence[0] = 7;
-        for(int i = 1; i <=100; i++){
+        for(int i = 1; i  < 100; i++){
             sequence[i] = 0;
         }
         for(int j{0}; j < 100; j++){
@@ -92,7 +98,9 @@ namespace count {
         int counter{0};
         for(int i{1}; i <= 9999; i++){
             string plc = to_string(i);
-            ranges::reverse(plc);
+
+            reverse(plc.begin(), plc.end());
+            // ranges::reverse(plc);
             int plch1 = stoi(plc);
             if(plch1 == i){
                 counter++;
@@ -117,6 +125,30 @@ namespace count {
 
         return counter;
     }
+
+    //problem #12
+    static int countOf1sInBinaryNums(){
+        int count{0};
+
+        for(int i{1}; i <= 1000; i++){
+        int  remainder{0}, dividend{i};
+
+        while(dividend > 0){
+            remainder = dividend % 2;
+            dividend /= 2;
+            if(remainder == 1){
+                count++;
+            }
+        }
+
+
+        }
+
+
+        return count;
+    }
+
+
 }
 
 namespace prime{
@@ -129,7 +161,7 @@ namespace prime{
                 case 1:
                     return false;
 
-                case 2: 
+                case 2:
                     return true;
 
                 default:
@@ -162,8 +194,6 @@ namespace prime{
         }
 }
 
-//problem #8
-
 //problem #9
 static int somethingConjectureHighestStepsIdk(){
     int ret_val{0};
@@ -179,7 +209,7 @@ static int somethingConjectureHighestStepsIdk(){
                 prz = 3 * prz + 1;
                 step_count++;
             }
-        } 
+        }
         if (plcholder < step_count) {
             plcholder = step_count;
             ret_val = i;
@@ -190,20 +220,11 @@ static int somethingConjectureHighestStepsIdk(){
     return ret_val;
 }
 
-
-//problem #11
-
-
-
-//problem #12
-
-
-
 int main(){
 
-
+    /*
     cout << sum::sumOfAllTheIntegersDivisibleBy4or7from1to500() << "\n";
-    
+
     cout << count::countOf7used1through1000() << "\n";
     cout << sum::sumOfDigits1thru1000() << "\n";
     cout << sum::shiIdkWhatToNameThis() << "\n";
@@ -213,22 +234,8 @@ int main(){
     cout << somethingConjectureHighestStepsIdk() << "\n";
     cout << count::countOfQuadraticTripletPairs(100) << "\n";
     cout << prime::sumOfPrimes(100, 200) << "\n";
-
-    printf("enter a number to check if it's prime");
-    while (1) {
-        int input{0}, val{0};
-
-        cin >> input;
-
-        try {
-            val = prime::checkIfPrime(input);
-        } catch (runtime_error& e) {
-            cout << "Error: " << e.what() << "\n";
-
-        }
-        val == 1 ? printf("Prime\n") : printf("Not a prime\n");
-     }
-
-
-
+    cout << count::countOf1sInBinaryNums() << "\n";
+     */
+    cout << count::countOf1sInBinaryNums() << "\n";
+    return 0;
 }
